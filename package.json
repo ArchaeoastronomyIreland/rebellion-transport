@@ -1,0 +1,14 @@
+{
+  "name": "rebellion-transport",
+  "version": "1.0.0",
+  "description": "Research interface for Irish 1798-era rebel transportation records.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "import": "node tools/import-data.js",
+    "check": "node --check tools/import-data.js && node --check app.js"
+  },
+  "dependencies": {
+    "pdf-parse": "latest"
+  }
+}

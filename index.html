@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irish Rebel Transportation Records</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">1798 Rebellion Research Dataset</p>
+      <h1>Irish rebel prisoners, prison ships, and transportation to Australia</h1>
+      <p class="lead">A working research interface for people recorded in Irish transportation sources as rebels, United Irishmen, state prisoners, sedition/treason prisoners, or otherwise connected with the aftermath of the 1798 Rebellion.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro card">
+      <h2>Background</h2>
+      <p>After the 1798 Rebellion, many suspected or convicted rebels were held in Irish prisons, barracks, hulks, and prison ships while the authorities decided whether to release them, commute sentence, allow emigration, enlist them for foreign service, or transport them. Surviving records are uneven: some entries give a prison ship or custody place, some give a sentence or crime, and others survive only as petitions by prisoners, relatives, employers, or landlords.</p>
+      <p>This dataset uses the National Archives of Ireland Ireland-Australia Transportation Records as the primary source, with particular attention to State Prisoners' Petitions (`SPP`) and keyword matches such as <strong>rebellion</strong>, <strong>United Irishman</strong>, <strong>United Irishmen</strong>, <strong>treason</strong>, <strong>sedition</strong>, and related terms. Australian cross-references are provisional matches against NSW convict-indents index data and contextual information from Peter Mayberry's Irish Convicts/Rebels material.</p>
+      <p class="source-note">Important: pre-1836 Irish transportation registers were destroyed in 1922, so absence from this dataset is not evidence that a person was not transported. Cross-references are marked with confidence and should be checked against the original archival records.</p>
+    </section>
+
+    <section class="stats-grid" id="stats-grid" aria-live="polite"></section>
+
+    <section class="card controls-card">
+      <div class="section-head">
+        <div>
+          <h2>Search and Filter</h2>
+          <p>Filter the parsed records. The table and export buttons use the current filtered result set.</p>
+        </div>
+        <div class="actions">
+          <button id="export-csv" type="button">Export CSV</button>
+          <button id="export-xlsx" type="button">Export Excel</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label>
+          <span>Search all fields</span>
+          <input id="search" type="search" placeholder="Name, prison ship, United Irishman, Wexford, Minerva...">
+        </label>
+        <label>
+          <span>Custody category</span>
+          <select id="filter-custody"></select>
+        </label>
+        <label>
+          <span>Imprisonment place</span>
+          <select id="filter-prison"></select>
+        </label>
+        <label>
+          <span>Transportation status</span>
+          <select id="filter-status"></select>
+        </label>
+        <label>
+          <span>Ship / transport</span>
+          <select id="filter-ship"></select>
+        </label>
+        <label>
+          <span>Trial place</span>
+          <select id="filter-trial"></select>
+        </label>
+      </div>
+
+      <div class="toggle-row">
+        <label><input id="filter-spp" type="checkbox"> SPP only</label>
+        <label><input id="filter-probable" type="checkbox"> probable transported only</label>
+        <label><input id="filter-australia" type="checkbox"> with Australian match</label>
+        <label><input id="filter-review" type="checkbox"> review-needed only</label>
+      </div>
+    </section>
+
+    <section class="card table-card">
+      <div class="table-head">
+        <div>
+          <h2>Records</h2>
+          <p id="result-count">Loading records...</p>
+        </div>
+        <button id="reset-filters" type="button" class="secondary">Reset filters</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="fullName">Name</th>
+              <th data-sort="crimeDescription">Crime / reason</th>
+              <th data-sort="imprisonmentPlace">Prison / prison ship</th>
+              <th data-sort="trialPlace">Trial / place</th>
+              <th data-sort="ship">Ship</th>
+              <th data-sort="transportationStatus">Status</th>
+              <th data-sort="bestAustralianMatch">Australian match</th>
+            </tr>
+          </thead>
+          <tbody id="records-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card sources">
+      <h2>Sources Used</h2>
+      <ul>
+        <li><a href="https://nationalarchives.ie/wp-content/uploads/2024/11/Ireland-Australia-transportation_DB.pdf" target="_blank" rel="noopener">National Archives of Ireland: Ireland-Australia Transportation Records</a></li>
+        <li><a href="https://members.pcug.org.au/~ppmay/rebels.htm" target="_blank" rel="noopener">Peter Mayberry: Irish Rebels to Australia</a></li>
+        <li><a href="https://members.pcug.org.au/~ppmay/convicts.htm" target="_blank" rel="noopener">Peter Mayberry: Irish Convicts to NSW</a></li>
+        <li><a href="https://media.githubusercontent.com/media/wragge/srnsw-indexes/master/data/convict-indents-index.csv" target="_blank" rel="noopener">State Records NSW convict indents index CSV mirror</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

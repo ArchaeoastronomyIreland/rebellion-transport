@@ -1,0 +1,595 @@
+{
+  "generatedAt": "2026-05-27T10:19:17.546Z",
+  "sourceNotes": {
+    "nationalArchives": "https://nationalarchives.ie/wp-content/uploads/2024/11/Ireland-Australia-transportation_DB.pdf",
+    "mayberryRebels": "https://members.pcug.org.au/~ppmay/rebels.htm",
+    "mayberryConvicts": "https://members.pcug.org.au/~ppmay/convicts.htm",
+    "nswIndents": "https://media.githubusercontent.com/media/wragge/srnsw-indexes/master/data/convict-indents-index.csv"
+  },
+  "totals": {
+    "naiParsedRecords": 38906,
+    "rebellionCandidateRecords": 1886,
+    "sppRecords": 1294,
+    "probableTransported": 196,
+    "withAustralianMatch": 157,
+    "nswIndentRows": 20000
+  },
+  "byCustodyCategory": [
+    {
+      "name": "(blank)",
+      "count": 542
+    },
+    {
+      "name": "gaol / prison",
+      "count": 433
+    },
+    {
+      "name": "other custody place",
+      "count": 359
+    },
+    {
+      "name": "prison ship / hulk",
+      "count": 282
+    },
+    {
+      "name": "barracks / military prison",
+      "count": 270
+    }
+  ],
+  "byImprisonmentPlace": [
+    {
+      "name": "(blank)",
+      "count": 542
+    },
+    {
+      "name": "New Geneva",
+      "count": 148
+    },
+    {
+      "name": "Kilmainham, Dublin",
+      "count": 61
+    },
+    {
+      "name": "New Geneva, Waterford",
+      "count": 47
+    },
+    {
+      "name": "Kilmainham gaol",
+      "count": 42
+    },
+    {
+      "name": "Castlebar, Co Mayo",
+      "count": 35
+    },
+    {
+      "name": "Provost, Dublin",
+      "count": 34
+    },
+    {
+      "name": "Wexford",
+      "count": 31
+    },
+    {
+      "name": "New Geneva Barracks",
+      "count": 28
+    },
+    {
+      "name": "Cork City",
+      "count": 27
+    },
+    {
+      "name": "Kilmainham",
+      "count": 24
+    },
+    {
+      "name": "Newgate",
+      "count": 24
+    },
+    {
+      "name": "Provost",
+      "count": 23
+    },
+    {
+      "name": "Newgate, Dublin",
+      "count": 17
+    },
+    {
+      "name": "Cork Penitentiary",
+      "count": 13
+    },
+    {
+      "name": "Belfast provost prison",
+      "count": 12
+    },
+    {
+      "name": "Cork",
+      "count": 12
+    },
+    {
+      "name": "City Gaol, Waterford",
+      "count": 10
+    },
+    {
+      "name": "Dundalk Guardhouse",
+      "count": 10
+    },
+    {
+      "name": "Geneva Barracks",
+      "count": 10
+    },
+    {
+      "name": "Kilmainham Gaol",
+      "count": 10
+    },
+    {
+      "name": "Dublin",
+      "count": 9
+    },
+    {
+      "name": "Guard house of Dundalk",
+      "count": 8
+    },
+    {
+      "name": "Provost Prison",
+      "count": 8
+    },
+    {
+      "name": "Belfast",
+      "count": 7
+    },
+    {
+      "name": "Dublin Castle",
+      "count": 7
+    },
+    {
+      "name": "Limerick",
+      "count": 7
+    },
+    {
+      "name": "Naas Gaol",
+      "count": 7
+    },
+    {
+      "name": "New Geneva barracks",
+      "count": 7
+    },
+    {
+      "name": "On board a tender",
+      "count": 7
+    },
+    {
+      "name": "City gaol, Waterford",
+      "count": 6
+    },
+    {
+      "name": "Enniskillen",
+      "count": 6
+    },
+    {
+      "name": "Kilmainham Dublin",
+      "count": 6
+    },
+    {
+      "name": "kilmainham gaol",
+      "count": 6
+    },
+    {
+      "name": "New Prison, Dublin",
+      "count": 6
+    },
+    {
+      "name": "Wexford gaol",
+      "count": 6
+    },
+    {
+      "name": "Wicklow",
+      "count": 6
+    },
+    {
+      "name": "Board the Lively Tender",
+      "count": 5
+    },
+    {
+      "name": "Enniskillen gaol",
+      "count": 5
+    },
+    {
+      "name": "Carrickfergus, Antrim",
+      "count": 4
+    },
+    {
+      "name": "Cork Gaol",
+      "count": 4
+    },
+    {
+      "name": "Dublin Habour",
+      "count": 4
+    },
+    {
+      "name": "Geneva barracks",
+      "count": 4
+    },
+    {
+      "name": "John and Esther tender",
+      "count": 4
+    },
+    {
+      "name": "Naas gaol",
+      "count": 4
+    },
+    {
+      "name": "On board tender Dublin",
+      "count": 4
+    },
+    {
+      "name": "Philipstown Gaol",
+      "count": 4
+    },
+    {
+      "name": "Provost prison",
+      "count": 4
+    },
+    {
+      "name": "Provost Prison, Dublin",
+      "count": 4
+    },
+    {
+      "name": "The lively tender, Cork",
+      "count": 4
+    }
+  ],
+  "byShip": [
+    {
+      "name": "(blank)",
+      "count": 1840
+    },
+    {
+      "name": "ALEXANDER",
+      "count": 4
+    },
+    {
+      "name": "HYDERABAD",
+      "count": 4
+    },
+    {
+      "name": "]",
+      "count": 3
+    },
+    {
+      "name": "HAVERING",
+      "count": 3
+    },
+    {
+      "name": "MEDWAY",
+      "count": 3
+    },
+    {
+      "name": "AMAZON 00/04/1854",
+      "count": 2
+    },
+    {
+      "name": "CALCUTTA, 18/04/1837",
+      "count": 2
+    },
+    {
+      "name": "TELLICHERRY 1805",
+      "count": 2
+    },
+    {
+      "name": "THE LIVELY TENDER",
+      "count": 2
+    },
+    {
+      "name": "AMAZON",
+      "count": 1
+    },
+    {
+      "name": "AMAZON APRIL 1854",
+      "count": 1
+    },
+    {
+      "name": "ATLAS",
+      "count": 1
+    },
+    {
+      "name": "Calcutta, 18/04/1837",
+      "count": 1
+    },
+    {
+      "name": "CLYDE, 08/05/1838",
+      "count": 1
+    },
+    {
+      "name": "HMS LIVELY",
+      "count": 1
+    },
+    {
+      "name": "HMS PRINCESS",
+      "count": 1
+    },
+    {
+      "name": "HOUGOUMONT; -- 128 of 5717 --",
+      "count": 1
+    },
+    {
+      "name": "Hyderabad",
+      "count": 1
+    },
+    {
+      "name": "HYDERABAD SEPTEMBER 1850",
+      "count": 1
+    },
+    {
+      "name": "Hyderabad; -- 359 of 5717 --",
+      "count": 1
+    },
+    {
+      "name": "I",
+      "count": 1
+    },
+    {
+      "name": "LONDON",
+      "count": 1
+    },
+    {
+      "name": "Lord Dalhousie",
+      "count": 1
+    },
+    {
+      "name": "MARY",
+      "count": 1
+    },
+    {
+      "name": "MARY 1",
+      "count": 1
+    },
+    {
+      "name": "WAVERLY 16/02/1839",
+      "count": 1
+    },
+    {
+      "name": "WAVERLY, 16/02/1839",
+      "count": 1
+    },
+    {
+      "name": "WESTMORELAND 18/4/1838",
+      "count": 1
+    },
+    {
+      "name": "WESTMORELAND, 18/04/1838",
+      "count": 1
+    },
+    {
+      "name": "WILLIAM, 00/02/1855",
+      "count": 1
+    }
+  ],
+  "byTrialPlace": [
+    {
+      "name": "(blank)",
+      "count": 1469
+    },
+    {
+      "name": "Co Limerick",
+      "count": 21
+    },
+    {
+      "name": "County Tipperary",
+      "count": 17
+    },
+    {
+      "name": "County Limerick",
+      "count": 16
+    },
+    {
+      "name": "Co Roscommon",
+      "count": 14
+    },
+    {
+      "name": "Co Tipperary",
+      "count": 14
+    },
+    {
+      "name": "Tralee, County Kerry",
+      "count": 12
+    },
+    {
+      "name": "County Clare",
+      "count": 11
+    },
+    {
+      "name": "County Sligo",
+      "count": 11
+    },
+    {
+      "name": "Co Cork",
+      "count": 9
+    },
+    {
+      "name": "Cork",
+      "count": 9
+    },
+    {
+      "name": "Limerick",
+      "count": 9
+    },
+    {
+      "name": "Co Longford",
+      "count": 8
+    },
+    {
+      "name": "County Roscommon",
+      "count": 8
+    },
+    {
+      "name": "Dublin",
+      "count": 8
+    },
+    {
+      "name": "King's Co",
+      "count": 8
+    },
+    {
+      "name": "County Cork",
+      "count": 7
+    },
+    {
+      "name": "Not tried",
+      "count": 7
+    },
+    {
+      "name": "County Mayo",
+      "count": 6
+    },
+    {
+      "name": "County Westmeath",
+      "count": 6
+    },
+    {
+      "name": "Naas, County Kildare",
+      "count": 6
+    },
+    {
+      "name": "Rathkeale, County Limerick",
+      "count": 6
+    },
+    {
+      "name": "Wicklow",
+      "count": 6
+    },
+    {
+      "name": "Cork City",
+      "count": 5
+    },
+    {
+      "name": "County Longford",
+      "count": 5
+    },
+    {
+      "name": "Mallow, County Cork",
+      "count": 5
+    },
+    {
+      "name": "Sligo",
+      "count": 5
+    },
+    {
+      "name": "Co Mayo",
+      "count": 4
+    },
+    {
+      "name": "Kilkenny",
+      "count": 4
+    },
+    {
+      "name": "Kings Co",
+      "count": 4
+    },
+    {
+      "name": "Nenagh, County Tipperary",
+      "count": 4
+    },
+    {
+      "name": "Queens Co",
+      "count": 4
+    },
+    {
+      "name": "Rathdrum, County Wicklow",
+      "count": 4
+    },
+    {
+      "name": "Shinrone",
+      "count": 4
+    },
+    {
+      "name": "Tipperary",
+      "count": 4
+    },
+    {
+      "name": "Waterford",
+      "count": 4
+    },
+    {
+      "name": "Wexford",
+      "count": 4
+    },
+    {
+      "name": "Cashel, County Tipperary",
+      "count": 3
+    },
+    {
+      "name": "County Kilkenny",
+      "count": 3
+    },
+    {
+      "name": "County Waterford",
+      "count": 3
+    },
+    {
+      "name": "Enniskillen Assizes",
+      "count": 3
+    },
+    {
+      "name": "Kilkenny City",
+      "count": 3
+    },
+    {
+      "name": "King's County",
+      "count": 3
+    },
+    {
+      "name": "Roscommon",
+      "count": 3
+    },
+    {
+      "name": "Westmeath",
+      "count": 3
+    },
+    {
+      "name": "Arklow, County Wicklow",
+      "count": 2
+    },
+    {
+      "name": "Belfast",
+      "count": 2
+    },
+    {
+      "name": "Birr, Kings Co",
+      "count": 2
+    },
+    {
+      "name": "Carlow",
+      "count": 2
+    },
+    {
+      "name": "Clonmel, County Tipperary",
+      "count": 2
+    }
+  ],
+  "byTransportationStatus": [
+    {
+      "name": "unknown",
+      "count": 1225
+    },
+    {
+      "name": "transportation sentence or petition",
+      "count": 408
+    },
+    {
+      "name": "probable transported (Australian match)",
+      "count": 155
+    },
+    {
+      "name": "probable transported",
+      "count": 41
+    },
+    {
+      "name": "not transported or alternative outcome indicated",
+      "count": 38
+    },
+    {
+      "name": "conflicting/needs review",
+      "count": 19
+    }
+  ]
+}
